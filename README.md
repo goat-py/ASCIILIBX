@@ -1,5 +1,5 @@
 # ASCIILIBX
-[1204.gif]
+![demo](1204.gif)
 
 
 
