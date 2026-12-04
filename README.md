@@ -1,8 +1,6 @@
 # ASCIILIBX
 ![demo](1204.gif)
 
-*output example (you can find original gif in /examples/vaporwave-sunset.gif*
-
 
 Library of ASCII-art **loading screens** for Python entry points, with a built-in **generator** that turns
 PNG / JPG / GIF / APNG into a compact, colour (8-bit) ASCII asset, and a tiny **player** that
