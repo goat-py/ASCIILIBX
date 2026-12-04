@@ -1,17 +1,18 @@
 [build-system]
-requires = ["setuptools>=61"]
+requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
 
 [project]
 name = "asciilibx"
+authors = [{name = "Nikita K"}]
 version = "0.1.0"
 description = "ASCII-art loading animations for Python entry points, with a built-in image/GIF to ASCII generator."
 readme = "README.md"
 requires-python = ">=3.9"
-license = { text = "MIT" }
+license = "MIT"
+license-files = ["LICENSE"]
 keywords = ["ascii", "loader", "spinner", "terminal", "animation", "gif"]
 classifiers = [
-    "License :: OSI Approved :: MIT License",
     "Programming Language :: Python :: 3",
     "Operating System :: OS Independent",
     "Environment :: Console",
@@ -19,6 +20,12 @@ classifiers = [
 ]
 # The player has no runtime dependencies. Pillow is only needed by the generator.
 dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/goat-py/ASCIILIBX"
+Repository = "https://github.com/goat-py/ASCIILIBX"
+Issues = "https://github.com/goat-py/ASCIILIBX/issues"
+
 
 [project.optional-dependencies]
 generator = ["Pillow>=9.1"]
