@@ -1,6 +1,7 @@
 # ASCIILIBX
 ![demo](1204.gif)
 
+*output example (you can find original gif in /examples/vaporwave-sunset.gif*
 
 
 Library of ASCII-art **loading screens** for Python entry points, with a built-in **generator** that turns
@@ -199,6 +200,7 @@ still be offensive or misleading), and terminal bugs in how SGR sequences themse
 * A switch for light terminal backgrounds (invert luminance mapping / reversed charset).
 * Frame de-duplication and delta encoding for smaller files.
 * Background-colour (half-block) rendering for double vertical resolution.
+* Rework luminance and resolution
 
 ## Development
 
