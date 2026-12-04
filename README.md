@@ -1,4 +1,7 @@
 # ASCIILIBX
+[1204.gif]
+
+
 
 Library of ASCII-art **loading screens** for Python entry points, with a built-in **generator** that turns
 PNG / JPG / GIF / APNG into a compact, colour (8-bit) ASCII asset, and a tiny **player** that
