@@ -200,6 +200,20 @@ still be offensive or misleading), and terminal bugs in how SGR sequences themse
 * Background-colour (half-block) rendering for double vertical resolution.
 * Rework luminance and resolution
 
+## Why i wrote asciilibx?
+
+As an ML engineer I spend a lot of time waiting on terminal jobs: loading
+models, preprocessing datasets, restoring checkpoints. In those moments the
+terminal is usually either silent and looks frozen, or flooded with scrolling
+log lines. Neither is pleasant to stare at.
+
+Most of my projects are terminal-based, so I built asciilibx for myself first:
+a small animation plays while the slow work runs, and the real logs go to a
+file, so nothing is lost. I'm sharing it for anyone who wants their CLI tools
+to feel a bit more polished.
+
+
+
 ## Development
 
 ```bash
