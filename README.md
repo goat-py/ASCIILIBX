@@ -208,8 +208,7 @@ terminal is usually either silent and looks frozen, or flooded with scrolling
 log lines. Neither is pleasant to stare at.
 
 Most of my projects are terminal-based, so I built asciilibx for myself first:
-a small animation plays while the slow work runs, and the real logs go to a
-file, so nothing is lost. I'm sharing it for anyone who wants their CLI tools
+a small animation plays while the slow work runs, and I send the real logs to a file with logging, so nothing is lost. I'm sharing it for anyone who wants their CLI tools
 to feel a bit more polished.
 
 
